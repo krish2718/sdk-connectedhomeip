@@ -184,7 +184,7 @@ if (CONFIG_CHIP_ROTATING_DEVICE_ID)
 endif()
 
 if(CONFIG_WIFI_NRF70)
-    matter_add_gn_arg_string("chip_mdns" "minimal")
+    matter_add_gn_arg_string("chip_mdns" "none")
 elseif (CONFIG_OPENTHREAD)
     matter_add_gn_arg_string("chip_mdns" "platform")
 else()
